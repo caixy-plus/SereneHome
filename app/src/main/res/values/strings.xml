@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安心控</string>
+    <string name="app_subtitle">安心控 · Pixel 灵动桌面</string>
+    <string name="accessibility_service_label">安心控 · 应用守护</string>
+    <string name="accessibility_service_description">用于在系统全局拦截超出可用时段或已加密锁定的应用，保护你的专注时间与隐私安全。安心控不会读取屏幕文本内容或上传任何应用数据。</string>
+</resources>
