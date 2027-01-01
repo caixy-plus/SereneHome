@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AnXinKong"
+rootProject.name = "SereneHome"
 include(":app")

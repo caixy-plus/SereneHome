@@ -1,4 +1,4 @@
-# 安心控 (AnXinKong)
+# SereneHome（安心控）
 
 专为 **Google Pixel 8 Pro**（Android 14 / 15 / 16）打造的 **Material You × ColorOS 灵动桌面**。保留原生 Pixel 干净通透的视觉体验与动态取色，同时融合 ColorOS 大文件夹、流体云状态胶囊与全方位应用管控、隐私隐蔽和 AI 壁纸生成能力。
 
