@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="SereneHome 安心控 — Material You × ColorOS Android Launcher">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1320" />
+      <stop offset="48%" stop-color="#132944" />
+      <stop offset="100%" stop-color="#0C1728" />
+    </linearGradient>
+    <radialGradient id="aura1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#4CC9F0" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#4CC9F0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="aura2" cx="84%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#6DD5A0" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#6DD5A0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="aura3" cx="62%" cy="18%" r="40%">
+      <stop offset="0%" stop-color="#8A7BFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8A7BFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="shieldOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F8FF" />
+      <stop offset="100%" stop-color="#B7DDFB" />
+    </linearGradient>
+    <linearGradient id="shieldInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F4F7D" />
+      <stop offset="100%" stop-color="#132E4D" />
+    </linearGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#D7EEFF" />
+      <stop offset="100%" stop-color="#9BE7C4" />
+    </linearGradient>
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
+    </linearGradient>
+    <clipPath id="roundClip">
+      <rect width="1280" height="360" rx="28" ry="28" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <!-- Base gradient + ambient fluid blobs -->
+    <rect width="1280" height="360" fill="url(#bg)" />
+    <rect width="1280" height="360" fill="url(#aura1)" />
+    <rect width="1280" height="360" fill="url(#aura2)" />
+    <rect width="1280" height="360" fill="url(#aura3)" />
+
+    <!-- Subtle decorative sweeping silk curve -->
+    <path d="M-40,295 C240,180 560,360 920,165 C1060,90 1190,120 1320,65"
+          fill="none" stroke="#8DE0FF" stroke-opacity="0.10" stroke-width="58" stroke-linecap="round" />
+    <path d="M-20,318 C270,210 600,340 940,185 C1090,115 1200,145 1310,95"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2" />
+
+    <!-- Left emblem card (Pixel × ColorOS shield aura) -->
+    <g transform="translate(86, 86)">
+      <rect x="0" y="0" width="188" height="188" rx="46" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5" />
+      <circle cx="94" cy="94" r="64" fill="none" stroke="#8DE0FF" stroke-opacity="0.35" stroke-width="2.5" />
+      <path d="M94,40 L135,56 L135,96 C135,121 116.5,141 94,149 C71.5,141 53,121 53,96 L53,56 Z"
+            fill="url(#shieldOuter)" />
+      <path d="M94,54 L122.5,65.5 L122.5,94.5 C122.5,112.5 110,127 94,133.5 C78,127 65.5,112.5 65.5,94.5 L65.5,65.5 Z"
+            fill="url(#shieldInner)" />
+      <path d="M77.5,94 L89.5,106 L112,81.5"
+            fill="none" stroke="#8DE0FF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Main Title & Subtitle -->
+    <g transform="translate(318, 128)">
+      <text x="0" y="0" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5" fill="url(#accentText)">
+        SereneHome
+      </text>
+      <text x="415" y="-4" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="500" fill="#B8DDFB" fill-opacity="0.92">
+        · 安心控
+      </text>
+      <text x="2" y="48" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" fill="#DCE9F7" fill-opacity="0.88">
+        Material You × ColorOS 灵动桌面  ·  为 Google Pixel 8 Pro 打造
+      </text>
+
+      <!-- ColorOS Fluid Glass Feature Pills -->
+      <g transform="translate(0, 78)" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500">
+        <rect x="0" y="0" width="124" height="36" rx="18" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.22" />
+        <circle cx="18" cy="18" r="4.5" fill="#6DD5A0" />
+        <text x="31" y="23" fill="#F2F7FF">时段控制</text>
+
+        <rect x="136" y="0" width="124" height="36" rx="18" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.22" />
+        <circle cx="154" cy="18" r="4.5" fill="#79C7FF" />
+        <text x="167" y="23" fill="#F2F7FF">加密访问</text>
+
+        <rect x="272" y="0" width="124" height="36" rx="18" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.22" />
+        <circle cx="290" cy="18" r="4.5" fill="#B8A3FF" />
+        <text x="303" y="23" fill="#F2F7FF">隐蔽空间</text>
+
+        <rect x="408" y="0" width="138" height="36" rx="18" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.22" />
+        <circle cx="426" cy="18" r="4.5" fill="#F4C16D" />
+        <text x="439" y="23" fill="#F2F7FF">智能 AI 壁纸</text>
+      </g>
+    </g>
+
+    <!-- Right subtle mini phone preview silhouette -->
+    <g transform="translate(1062, 54)" opacity="0.9">
+      <rect x="0" y="0" width="142" height="252" rx="28" fill="#0B1320" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="2" />
+      <rect x="52" y="10" width="38" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2" />
+      <text x="71" y="54" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" font-weight="300" fill="#FFFFFF" fill-opacity="0.92">14:30</text>
+      <rect x="20" y="72" width="102" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.14" />
+      <circle cx="33" cy="84" r="3.5" fill="#6DD5A0" />
+      <rect x="43" y="81" width="60" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.55" />
+      <!-- Large folder tiles -->
+      <rect x="20" y="110" width="46" height="46" rx="14" fill="#FFFFFF" fill-opacity="0.16" />
+      <rect x="76" y="110" width="46" height="46" rx="14" fill="#FFFFFF" fill-opacity="0.16" />
+      <circle cx="35" cy="125" r="7" fill="#79C7FF" fill-opacity="0.8" />
+      <circle cx="51" cy="125" r="7" fill="#6DD5A0" fill-opacity="0.8" />
+      <circle cx="35" cy="141" r="7" fill="#B8A3FF" fill-opacity="0.8" />
+      <circle cx="91" cy="125" r="7" fill="#F4C16D" fill-opacity="0.8" />
+      <circle cx="107" cy="125" r="7" fill="#8DE0FF" fill-opacity="0.8" />
+      <circle cx="91" cy="141" r="7" fill="#F28B82" fill-opacity="0.7" />
+      <!-- App icons row -->
+      <rect x="20" y="170" width="22" height="22" rx="7" fill="#FFFFFF" fill-opacity="0.4" />
+      <rect x="47" y="170" width="22" height="22" rx="7" fill="#79C7FF" fill-opacity="0.55" />
+      <rect x="74" y="170" width="22" height="22" rx="7" fill="#6DD5A0" fill-opacity="0.55" />
+      <rect x="100" y="170" width="22" height="22" rx="7" fill="#B8A3FF" fill-opacity="0.55" />
+      <!-- Dock -->
+      <rect x="16" y="210" width="110" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.2" />
+      <circle cx="34" cy="224" r="7" fill="#FFFFFF" fill-opacity="0.7" />
+      <circle cx="58" cy="224" r="7" fill="#FFFFFF" fill-opacity="0.7" />
+      <circle cx="84" cy="224" r="7" fill="#FFFFFF" fill-opacity="0.7" />
+      <circle cx="108" cy="224" r="7" fill="#FFFFFF" fill-opacity="0.7" />
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="27.25" ry="27.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
+  </g>
+</svg>
